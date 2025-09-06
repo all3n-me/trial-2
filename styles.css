@@ -1,0 +1,88 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #e9a4ce, #ce19a7);
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    max-width: 400px;
+}
+
+.profile-image {
+    width: 200px;
+    height: auto;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+}
+
+h1 {
+    font-size: 2rem;
+    margin: 1rem 0;
+}
+
+p {
+    font-size: 1rem;
+    margin: 0.5rem 0 1rem;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.btn {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.yes {
+    background: #4caf50;
+    color: white;
+}
+
+.no {
+    background: #e53935;
+    color: white;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+.quiz-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2rem; /* spacing between options */
+    margin-top: 1.5rem;
+    flex-wrap: wrap; /* allows wrapping on smaller screens */
+}
+
+.option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 200px; /* keep each option compact */
+}
+
+.quiz-image {
+    width: 180px;   /* consistent size */
+    height: 180px;  /* crop to square */
+    object-fit: cover; /* crop without distortion */
+    border-radius: 15px;
+    margin-bottom: 0.5rem;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
